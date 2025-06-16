@@ -1,0 +1,103 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{reference1}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=ec035fa1fc51d211f9ffc65e72aaaaff}{%
+           family={Э.\bibnamedelimi Таненбаум},
+           familyi={Э\bibinitperiod\bibinitdelim Т\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Питер}%
+      }
+      \strng{namehash}{ec035fa1fc51d211f9ffc65e72aaaaff}
+      \strng{fullhash}{ec035fa1fc51d211f9ffc65e72aaaaff}
+      \strng{fullhashraw}{ec035fa1fc51d211f9ffc65e72aaaaff}
+      \strng{bibnamehash}{ec035fa1fc51d211f9ffc65e72aaaaff}
+      \strng{authorbibnamehash}{ec035fa1fc51d211f9ffc65e72aaaaff}
+      \strng{authornamehash}{ec035fa1fc51d211f9ffc65e72aaaaff}
+      \strng{authorfullhash}{ec035fa1fc51d211f9ffc65e72aaaaff}
+      \strng{authorfullhashraw}{ec035fa1fc51d211f9ffc65e72aaaaff}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{6}
+      \field{title}{Компьютерные сети}
+      \field{year}{2024}
+      \field{pages}{992}
+      \range{pages}{1}
+    \endentry
+    \entry{reference2}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=a00377e32b93925ecb91cf4b2d3b7063}{%
+           family={В.\bibnamedelimi Олифер},
+           familyi={В\bibinitperiod\bibinitdelim О\bibinitperiod}}}%
+        {{hash=e0a985b020be9e3cbe5a9afb48708106}{%
+           family={Н.\bibnamedelimi Олифер},
+           familyi={Н\bibinitperiod\bibinitdelim О\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Питер}%
+      }
+      \strng{namehash}{a6e4d931ad7bf3b2afcaf9341824a20c}
+      \strng{fullhash}{a6e4d931ad7bf3b2afcaf9341824a20c}
+      \strng{fullhashraw}{a6e4d931ad7bf3b2afcaf9341824a20c}
+      \strng{bibnamehash}{a6e4d931ad7bf3b2afcaf9341824a20c}
+      \strng{authorbibnamehash}{a6e4d931ad7bf3b2afcaf9341824a20c}
+      \strng{authornamehash}{a6e4d931ad7bf3b2afcaf9341824a20c}
+      \strng{authorfullhash}{a6e4d931ad7bf3b2afcaf9341824a20c}
+      \strng{authorfullhashraw}{a6e4d931ad7bf3b2afcaf9341824a20c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Компьютерные сети. Принципы, технологии, протоколы. Учебник}
+      \field{year}{2016}
+      \field{pages}{996}
+      \range{pages}{1}
+    \endentry
+    \entry{CLion}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=b6a77f3f5bead76a495a90d63703e1f9}{%
+           family={JetBrains},
+           familyi={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6a77f3f5bead76a495a90d63703e1f9}
+      \strng{fullhash}{b6a77f3f5bead76a495a90d63703e1f9}
+      \strng{fullhashraw}{b6a77f3f5bead76a495a90d63703e1f9}
+      \strng{bibnamehash}{b6a77f3f5bead76a495a90d63703e1f9}
+      \strng{authorbibnamehash}{b6a77f3f5bead76a495a90d63703e1f9}
+      \strng{authornamehash}{b6a77f3f5bead76a495a90d63703e1f9}
+      \strng{authorfullhash}{b6a77f3f5bead76a495a90d63703e1f9}
+      \strng{authorfullhashraw}{b6a77f3f5bead76a495a90d63703e1f9}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.jetbrains.com/clion/}}
+      \field{title}{CLion}
+      \field{year}{2024}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

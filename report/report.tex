@@ -1,0 +1,59 @@
+%! Author = vyleg
+%! Date = 23.11.2023
+
+% Preamble
+
+\documentclass{bmstu}
+
+
+\lstset{
+  numbers=left,             % Подсчёт строк слева
+  numberstyle=\tiny,        % Размер шрифта для номеров строк
+  stepnumber=1,             % Номер строки через каждые 1 строку
+  numbersep=5pt,            % Расстояние между номерами строк и кодом
+  xleftmargin=25pt,         % Отступ слева для листинга
+  frame=single,             % Рамка вокруг листинга
+  basicstyle=\ttfamily,     % Шрифт для кода
+  captionpos=b,             % Позиция заголовка (снизу)
+  breaklines=true,          % Перенос длинных строк
+  showstringspaces=false,   % Не показывать пробелы в строках
+  columns=flexible,         % Гибкая настройка столбцов
+  extendedchars=true        % Для корректного отображения всех символов
+}
+
+
+
+\renewcommand{\labelitemi}{--}  % Изменяет маркер на тире
+\usepackage{enumitem}
+
+% Настроим стиль нумерации для всех списков
+\setlist[enumerate, 1]{label=\arabic*.}  % 1.
+\setlist[enumerate, 2]{label=\theenumi\arabic*.}  % 1.1
+\setlist[enumerate, 3]{label=\theenumii\arabic*.}  % 1.1.1
+\setlist[enumerate, 4]{label=\theenumiii\arabic*.}  % 1.1.1.1
+
+\usepackage[final]{pdfpages}
+
+\begin{document}
+    \includepdf[pages=1]{titul.pdf}
+
+
+\begin{essay}{}
+    Ключевые слова:
+    статик-сервер, prefork, select, http.
+
+    Цель работы: разработка высокопроизводительного сервера для отдачи статического содержимого, обеспечивающего эффективное использование системных ресурсов и демонстрирующего основы работы с низкоуровневыми системными вызовами операционной системы.
+
+    В рамках данной курсовой работы был разработан статический сервер на языке программирования C. Сервер реализован без использования сторонних библиотек, с применением паттерна prefork и системного вызова select.
+
+\end{essay}
+
+    \def\contentsname{\hfill\centering СОДЕРЖАНИЕ\hfill}
+    \include{parts/02-contents}
+    \include{parts/03-introduction}
+    \include{parts/04-save}
+    \include{parts/05-prognose}
+    \include{parts/06-conclusion}
+    \include{parts/sources}
+    \include{parts/additional1}
+\end{document}
